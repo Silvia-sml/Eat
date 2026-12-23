@@ -14,7 +14,7 @@ const dishes=[
     name:"Beef Stew",
     protein:["Beef"],
     veggie:false,
-    carbo:true,
+    carbo:false,
     cookingMethod:"Stew",
     cookingTime:120,
     category:"Main",
